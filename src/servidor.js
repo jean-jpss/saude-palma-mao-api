@@ -31,6 +31,7 @@ import rotasDisponibilidades from './routes/disponibilidadeRoutes.js';
 import rotasAgendamentos from './routes/agendamentoRoutes.js';
 import rotasAgenda from './routes/agendaRoutes.js';
 import rotasPacientes from './routes/pacienteRoutes.js';
+import rotasTriagens from './routes/triagemRoutes.js';
 
 const app = express();
 const PORTA = process.env.PORT || process.env.PORTA || 3000;
@@ -126,6 +127,7 @@ app.use('/profissionais', rotasProfissionais);
 app.use('/disponibilidades', rotasDisponibilidades);
 app.use('/agendamentos', rotasAgendamentos);
 app.use('/agenda', rotasAgenda);
+app.use('/triagens', rotasTriagens);
 
 // 404 padronizado. Precisa vir depois de todas as rotas.
 app.use((requisicao, resposta) => {
